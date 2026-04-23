@@ -1,0 +1,49 @@
+<!doctype html>
+<html>
+  <head>
+    <style>
+      body {
+        font-family: sans-serif;
+        text-align: center;
+        background: #f4f4f4;
+        padding-top: 50px;
+      }
+      .box {
+        background: white;
+        padding: 20px;
+        display: inline-block;
+        border-radius: 10px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+      }
+      input {
+        padding: 10px;
+        border-radius: 5px;
+        border: 1px solid #ccc;
+      }
+      button {
+        padding: 10px 20px;
+        background: #28a745;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="box">
+      <h2>Celsius to Fahrenheit</h2>
+      <input type="number" id="celsius" placeholder="Celsius likho..." />
+      <button onclick="convert()">Badlo!</button>
+      <h3 id="result"></h3>
+    </div>
+
+    <script>
+      function convert() {
+        let c = document.getElementById("celsius").value;
+        let f = (c * 9) / 5 + 32; // Wahi Python wala formula!
+        document.getElementById("result").innerText = f + " °F";
+      }
+    </script>
+  </body>
+</html>
